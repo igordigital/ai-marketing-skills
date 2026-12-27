@@ -1,0 +1,13 @@
+{
+  "id": "P083",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up of my own store got my attention and $3k isn't the problem at my revenue, but I've heard 'fast and on budget' before from someone I'd never met and it cost me months. A cold email promising 7 days from an 'AI-first process' sounds exactly like the pitch that burned me last time.",
+  "objection": "Who are these people and have they actually done this for a store my size without breaking my apps, checkout or SEO? 'Senior designer' and 'proprietary process' are words anyone can put in an email.",
+  "would_change_my_mind": "Two or three live stores in my revenue range I can click through, with owners I could actually message, showing before-and-after conversion or speed numbers and that it really launched in 7 days.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 5000,
+  "price_too_expensive": 9000
+}

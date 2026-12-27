@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store is a neat trick, but $3,000 is a big chunk of what a side store like mine clears in a year. I'd get a couple of quotes and look on Fiverr and Upwork first, where I can find a Shopify theme person for a few hundred bucks.",
+  "objection": "I can't see how a new look pays back $3,000 on a store my size. 'Senior designer' and 'AI-first process' sound like every other cold email I get, and nothing in it shows me it'll bring in more sales.",
+  "would_change_my_mind": "A smaller package around $800-$1,000, or proof from stores my size that a revamp brought in enough extra sales to cover the cost within a few months.",
+  "price_too_cheap": 150,
+  "price_cheap": 500,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

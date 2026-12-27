@@ -1,0 +1,13 @@
+{
+  "id": "P095",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store is a nice touch and the rollback promise helps, but $3,000 is a big chunk of what a side store earns me. I can get a decent theme and a Fiverr or Upwork Shopify dev to set it up for well under half that, so I'd get quotes first.",
+  "objection": "Three grand for a side business that I'm not sure will make it back, and I still don't fully trust that my rankings and apps won't take a hit no matter what the email says.",
+  "would_change_my_mind": "A price closer to $1,200-1,500, or a guarantee tied to conversion rate or sales, not just mobile speed, plus proof from a few similar small stores that kept their Google traffic.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

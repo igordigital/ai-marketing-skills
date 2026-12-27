@@ -1,0 +1,39 @@
+{
+  "business": "Target Arm Wefunder raise (Reg CF, common stock): robotic systems that launch and recover drones from moving vehicles and vessels",
+  "target": "US retail investors who browse equity-crowdfunding platforms like Wefunder and put $100 to $5,000 into a startup round",
+  "where": "Online, on the Wefunder listing page",
+  "age": [22, 70],
+  "segments": [
+    {"name": "Young retail investor, first crowdfunding cheques", "share": 0.30, "income": [45000, 95000]},
+    {"name": "Mid-career professional with a small angel/crowdfunding portfolio", "share": 0.35, "income": [95000, 200000]},
+    {"name": "Accredited or near-accredited investor, sizeable portfolio", "share": 0.20, "income": [200000, 450000]},
+    {"name": "Retiree or near-retiree investing savings", "share": 0.15, "income": [40000, 110000]}
+  ],
+  "behaviours": [
+    {"name": "Mission / patriot investor", "share": 0.15, "how": "Backs companies that support the US military, veterans or national security."},
+    {"name": "Tech/trend chaser", "share": 0.15, "how": "Invests in whatever sector is hot right now: AI, drones, robotics, space."},
+    {"name": "Valuation hawk", "share": 0.15, "how": "Looks first at the valuation versus revenue and walks away if it looks rich."},
+    {"name": "Due-diligence reader", "share": 0.15, "how": "Reads the Form C, financials and risk factors before putting in a dollar."},
+    {"name": "Portfolio spreader", "share": 0.15, "how": "Puts small, equal cheques into many startups, expecting most to fail."},
+    {"name": "Burned before", "share": 0.10, "how": "Lost money on earlier crowdfunding deals and is now very selective."},
+    {"name": "Values-screened investor", "share": 0.10, "how": "Avoids weapons and military-related companies on ethical grounds."},
+    {"name": "Liquidity worrier", "share": 0.05, "how": "Hates locking money up for years with no way to sell."}
+  ],
+  "objections": [
+    "A $106M valuation looks very rich for about $1M in yearly revenue",
+    "Defense contracts are slow and lumpy, and R&D money is not procurement",
+    "Common stock in a private company means no way to sell for years",
+    "Only 26 investors and $101K raised so far, why so little interest?",
+    "Can a small company beat big defense primes at this?",
+    "I'm not comfortable investing in military technology",
+    "I don't understand the technology well enough to judge it",
+    "My money gets diluted in later venture rounds"
+  ],
+  "habits": [
+    "you have already invested in a few startups on Wefunder or StartEngine",
+    "you follow defense and drone news on X and YouTube",
+    "you are a veteran or have family in the military",
+    "you keep most of your savings in index funds",
+    "you mostly hear about crowdfunding deals from email newsletters"
+  ]
+}

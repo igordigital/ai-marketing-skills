@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I'd normally put my usual $500 cheque in a deal like this, but $106M pre-money on about $1M of trailing revenue is roughly 100x sales, and most of that revenue looks like R&D contracts, not real orders. I'll pass on this round and keep the $500 for something priced like an early-stage company.",
+  "objection": "R&D money is not procurement. Ten SBIR-style contracts and soldiers trying it in training don't mean the Army will buy it at scale, and defense buying is slow and lumpy, so the valuation is pricing in a production contract that doesn't exist yet. The 'reduced from $125M' framing and only $101K from 26 investors don't reassure me either.",
+  "would_change_my_mind": "A signed production or procurement contract (a real program of record or purchase order, not more R&D money), or the valuation cut to something like $30-40M.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.25,
+  "price_too_expensive": 3.25
+}

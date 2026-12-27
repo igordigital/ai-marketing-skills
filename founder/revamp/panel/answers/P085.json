@@ -1,0 +1,13 @@
+{
+  "id": "P085",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "I'll admit the mock-up of my own store caught my eye, but I'm buried in orders and stock right now, and even with a 7-day timeline I'd have to approve things and check everything works, which I just don't have time for. On top of that, $3,000 is a big bite for a store my size when I can't see the extra sales it would bring.",
+  "objection": "$3,000 is a lot for a small store like mine, and I get pitched by agencies every week, so I have no idea if this one would actually bring in more sales or just give me a prettier site.",
+  "would_change_my_mind": "Real numbers from stores my size showing the revamp paid for itself in sales within a couple of months, plus a promise that it takes no more than an hour or two of my time.",
+  "price_too_cheap": 400,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

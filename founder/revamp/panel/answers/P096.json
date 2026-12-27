@@ -1,0 +1,13 @@
+{
+  "id": "P096",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up looks good and $3k isn't scary, but I've paid for a site before that ran late and never got finished, and a 7-day promise from a cold email sounds exactly like what I heard last time. My sales come from repeat customers and Instagram anyway, so I'm not convinced a prettier homepage moves the needle.",
+  "objection": "Nothing here promises more sales, just a faster store and a refundable deposit. Will a new design actually sell more, or just look nicer, and will these people actually finish on time?",
+  "would_change_my_mind": "Before-and-after conversion numbers from a few stores like mine that I can actually contact, plus a guarantee tied to launch date or results, not just page speed.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 4500,
+  "price_too_expensive": 8000
+}

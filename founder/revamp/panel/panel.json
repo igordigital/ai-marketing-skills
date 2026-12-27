@@ -1,0 +1,107 @@
+{
+ "n": 100,
+ "seed": 863723,
+ "customer": {
+  "business": "The 7-Day Store Revamp: AI-first Shopify store redesign with a senior designer, live in 7 days, from $3,000",
+  "target": "Owners of small Shopify stores (owner-run, 0-5 staff) whose storefront looks dated, who make real sales online and decide on spending themselves",
+  "where": "Online; reached by cold email or DM with a free mock-up of their own homepage",
+  "age": [
+   26,
+   62
+  ],
+  "segments": [
+   {
+    "name": "Side-business store owner, store revenue under about $150k a year",
+    "share": 0.3,
+    "income": [
+     35000,
+     80000
+    ]
+   },
+   {
+    "name": "Full-time owner of a small established brand, store revenue about $150k-$1M a year",
+    "share": 0.4,
+    "income": [
+     60000,
+     160000
+    ]
+   },
+   {
+    "name": "Growing brand with a small team, store revenue about $1M-$5M a year",
+    "share": 0.2,
+    "income": [
+     120000,
+     300000
+    ]
+   },
+   {
+    "name": "Brick-and-mortar retailer whose Shopify store is a secondary channel",
+    "share": 0.1,
+    "income": [
+     50000,
+     130000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "DIY tinkerer",
+    "share": 0.15,
+    "how": "Built the store themselves with a theme and the Shopify editor, and would rather spend weekends than money."
+   },
+   {
+    "name": "Price shopper",
+    "share": 0.15,
+    "how": "Gets three quotes and checks Fiverr and Upwork before paying anyone."
+   },
+   {
+    "name": "Burned before",
+    "share": 0.15,
+    "how": "Paid an agency or freelancer for a website that ran late, went over budget or was never finished."
+   },
+   {
+    "name": "Numbers-driven grower",
+    "share": 0.15,
+    "how": "Watches conversion rate and ROAS, and spends only when they can see the payback."
+   },
+   {
+    "name": "Too busy to deal with it",
+    "share": 0.15,
+    "how": "Knows the site needs work but is buried in orders, stock and customer service."
+   },
+   {
+    "name": "Brand and design conscious",
+    "share": 0.1,
+    "how": "Cares a lot about how the brand looks and is picky about design."
+   },
+   {
+    "name": "AI sceptic",
+    "share": 0.08,
+    "how": "Distrusts anything sold as AI and assumes it will look generic."
+   },
+   {
+    "name": "Ignores cold outreach",
+    "share": 0.07,
+    "how": "Deletes unsolicited sales emails and DMs almost automatically."
+   }
+  ],
+  "objections": [
+   "$3,000 is a lot for a small store like mine",
+   "AI design will look generic, like every other store",
+   "Who are you? This came out of nowhere in my inbox",
+   "Will a new design actually sell more, or just look nicer?",
+   "I'm scared of losing my Google rankings or breaking my apps",
+   "Seven days sounds too good to be true",
+   "I could just buy a new theme for a few hundred dollars and do it myself",
+   "Now is a bad time, we're heading into a busy season"
+  ],
+  "habits": [
+   "you run the store from your phone between packing orders",
+   "you spend a few thousand a month on Meta ads",
+   "you get several cold emails a week from agencies and app developers",
+   "you last redesigned your store several years ago",
+   "you sell mostly to repeat customers and through Instagram"
+  ]
+ },
+ "pitch": "(You received this by email, along with an image of a mock-up of your own store's homepage redesigned with your logo and products.)\nThe 7-Day Store Revamp: your Shopify store redesigned by a senior designer with a proprietary AI-first process, and live in 7 days, from $3,000.\nHow it works: Day 1 a \"Store X-ray\" analyses what is costing you sales; Day 2 you approve one design direction; Days 3-6 they build, test speed, SEO and apps, and polish; Day 7 it launches on a duplicate theme with one-click rollback. Your products, apps, reviews and URLs stay as they are.\nIncluded: the Store X-ray report, a before-and-after speed report, and 30 days of fixes plus a \"how to edit your store\" video.\nGuarantees: if you don't approve the design direction, your deposit is refunded; if the new store isn't faster on mobile than your current one, they fix it free.\nTerms: 50% when you approve the design direction, the balance at launch. They take a limited number of revamps each month.\n(For this panel: \"price\" means the price of the whole revamp project in US dollars; \"purchases_first_month\" is 1 if you would sign up, else 0.)"
+}

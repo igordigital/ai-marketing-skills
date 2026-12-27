@@ -1,0 +1,13 @@
+{
+  "id": "P053",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "We're heading into a busy season and I'm not touching the storefront while it's making money. The mock-up is a nice touch, but a new look doesn't show me any payback, and I'd park this until after the season at the earliest.",
+  "objection": "Nothing here shows me a conversion lift or ROAS impact I can count on. A redesign that's only promised to be faster could just as easily drop my conversion rate right when traffic peaks, and $3,000+ with no performance numbers behind it is a guess.",
+  "would_change_my_mind": "Before-and-after conversion rate data from comparable stores, or a guarantee tied to conversion rate rather than just mobile speed, offered for a slot after my busy season.",
+  "price_too_cheap": 800,
+  "price_cheap": 1500,
+  "price_expensive": 3500,
+  "price_too_expensive": 6000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I'm not comfortable putting my money into military technology, full stop, and even setting that aside, $106M pre-money on about $1M of trailing revenue is roughly 100x sales, which is far too rich for me. I'd invest $0.",
+  "objection": "It's a defense product first and foremost, and that's not something I want in my portfolio; the 'reduced' valuation is still wildly ahead of the revenue.",
+  "would_change_my_mind": "Probably nothing in this round; at most, if the business were genuinely civilian-first (maritime or public safety) and priced closer to 10-15x revenue, I'd look again.",
+  "price_too_cheap": 0.3,
+  "price_cheap": 0.6,
+  "price_expensive": 1.0,
+  "price_too_expensive": 1.5
+}

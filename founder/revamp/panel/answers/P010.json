@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The store is my second channel, not my main one. $3,000 for a redesign when I can buy a premium theme for a few hundred and set it up myself, or find someone on Upwork for under a grand, is hard for me to justify.",
+  "objection": "I don't know what I'm paying the extra $2,000 for over a good theme and a freelancer. 'AI-first process' sounds to me like it's cheaper for them to make, so why is it more expensive for me?",
+  "would_change_my_mind": "A price around $1,200-1,500, or real before-and-after conversion numbers from stores like mine showing the redesign pays for itself out of the ad spend I'm already running.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

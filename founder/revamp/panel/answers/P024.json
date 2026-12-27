@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up with my own logo is a nice touch and the rollback promise is the right thing to say, but this is one of several cold agency emails I get a week, and I can't take a stranger's word that my rankings and apps will survive. I'm buried in orders right now, so I'm not handing my store to someone I've never heard of.",
+  "objection": "Anyone can say 'your URLs and apps stay the same.' If my Google traffic drops after launch, 30 days of fixes won't give me back the sales I lost, and I don't know these people from any other cold emailer.",
+  "would_change_my_mind": "Proof from Shopify stores my size: before-and-after Search Console traffic and a couple of owners I could actually talk to, plus a guarantee that covers an SEO drop and not just mobile speed.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 4500,
+  "price_too_expensive": 7000
+}

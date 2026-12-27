@@ -1,0 +1,13 @@
+{
+  "id": "P022",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I spread small cheques across a lot of startups, but I'm not comfortable putting my money into military technology, so this one's a pass at $0 no matter how good the traction looks. On top of that, $106M pre-money on about $1M of revenue feels rich for a crowdfunding round.",
+  "objection": "It's military-first. Even if the commercial uses come later, the near-term business is selling to the Army, Air Force and Space Force, and I don't want my portfolio funding that.",
+  "would_change_my_mind": "If the company led with the commercial side (maritime, logistics, public safety) as the main business instead of 'later', I'd consider a small $100-$250 cheque.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.0,
+  "price_expensive": 3.5,
+  "price_too_expensive": 4.5
+}

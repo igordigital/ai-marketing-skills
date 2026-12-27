@@ -1,0 +1,13 @@
+{
+  "id": "P094",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The second I read 'proprietary AI-first process' I assumed I'd pay $3,000 for the same template look everyone else has. My shop floor is where most of my money comes from, so the website isn't worth that kind of gamble right now.",
+  "objection": "It's AI-made, so it'll look generic and nothing like my store. And the mock-up with my logo on it feels like a sales trick, not proof of a real designer's work.",
+  "would_change_my_mind": "A portfolio of real stores they've done, with the owners named so I could call one, that don't look alike, plus a clear before-and-after sales number from a shop my size.",
+  "price_too_cheap": 500,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3000
+}

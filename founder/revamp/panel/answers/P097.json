@@ -1,0 +1,13 @@
+{
+  "id": "P097",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is a lot when I can buy a premium theme for a few hundred bucks and set it up myself over a weekend, or get an Upwork freelancer to do it for half that. The mock-up was a nice touch, but this is one of several cold emails I got this week.",
+  "objection": "I'm not sure what $3,000 gets me that a $350 theme plus a $1,000 freelancer doesn't, and 'proprietary AI-first process' sounds like they're using AI to cut corners while charging senior-designer prices.",
+  "would_change_my_mind": "Hard numbers from comparable stores showing the revamp paid for itself in conversion lift within a couple of months, plus a lower entry price around $1,500.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

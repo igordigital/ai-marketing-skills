@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I follow drone news because it fascinates me, not because I want my own money backing military hardware, so I'm putting in $0 here. Even setting that aside, $106M pre-money on $1M of trailing revenue is a lot to ask from a retail check that can't be sold.",
+  "objection": "It's military technology first. Commercial uses are a 'later' promise, so my money would be funding defense work I'm not comfortable with, at a valuation that already assumes big Army orders.",
+  "would_change_my_mind": "A real commercial line like maritime or public-safety recovery with paying non-military customers and its own revenue, plus a valuation closer to $40-50M.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.6,
+  "price_expensive": 2.6,
+  "price_too_expensive": 3.5
+}

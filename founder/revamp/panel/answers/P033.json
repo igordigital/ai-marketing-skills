@@ -1,0 +1,13 @@
+{
+  "id": "P033",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "This is a cold email from someone I've never heard of, and I delete those on reflex. Putting my logo on a mock-up is clever, but it just tells me they scraped my store. It doesn't tell me they're any good.",
+  "objection": "Who are you? Somebody I don't know wants $3,000 to rebuild the store that pays my bills, and 'proprietary AI-first process' sounds like a template with a markup.",
+  "would_change_my_mind": "A referral from another store owner I know and trust who had it done, with their real before-and-after numbers.",
+  "price_too_cheap": 800,
+  "price_cheap": 1500,
+  "price_expensive": 4000,
+  "price_too_expensive": 7000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P092",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store looks nice, I'll admit, but $3,000 is a big chunk of what this side business clears in a year. Most of my sales come from repeat customers and Instagram anyway, so I'd get quotes on Upwork and Fiverr or just buy a better theme and do it myself first.",
+  "objection": "I can't tell how much of that $3,000 buys something I can't get for $500 from a freelancer plus a $300 theme. 'AI-first' sounds like it should make it cheaper, not more expensive.",
+  "would_change_my_mind": "A lighter package around $1,000 to $1,200, or proof from stores my size that the revamp made back its cost in extra sales within a few months.",
+  "price_too_cheap": 250,
+  "price_cheap": 600,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

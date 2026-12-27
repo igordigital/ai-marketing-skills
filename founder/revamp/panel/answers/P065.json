@@ -1,0 +1,13 @@
+{
+  "id": "P065",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up with my own logo got my attention, and the rollback and keeping my URLs help with the SEO worry, but this is a cold email from people I've never heard of. I'm not handing my store to them on the strength of one pretty image and the words 'AI-first', which honestly makes me think of a template.",
+  "objection": "I don't know who the senior designer is or what stores they've done. Seven days with AI sounds like a rush job, and if my rankings drop or my apps break mid-campaign while I'm spending thousands a month on Meta, that costs me more than $3,000.",
+  "would_change_my_mind": "A portfolio of real Shopify stores they've redesigned, with live links, plus before-and-after Google traffic from those stores and a call with the actual designer.",
+  "price_too_cheap": 1000,
+  "price_cheap": 2500,
+  "price_expensive": 6000,
+  "price_too_expensive": 10000
+}

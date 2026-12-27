@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already paid someone for a site that ran late and never got finished, and now an email promises a full redesign in seven days. The mock-up looks nice, but $3,000 is real money for a side business where most of my sales come from repeat customers and Instagram anyway.",
+  "objection": "Seven days sounds too good to be true. Last time I paid half up front and spent weeks chasing the guy. 'AI-first' makes me think the result will look like everyone else's store.",
+  "would_change_my_mind": "Talking to two or three real small Shopify owners they've done this for, plus seeing their before-and-after stores and sales numbers, and paying nothing until the site is actually live and I've approved it.",
+  "price_too_cheap": 500,
+  "price_cheap": 1000,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

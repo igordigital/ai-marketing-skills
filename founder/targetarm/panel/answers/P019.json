@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I'm not putting my money into military hardware, even if the contracts look real. Add a $106M valuation after I've already lost money on crowdfunding deals and only $101K raised from 26 people, and I'm investing $0.",
+  "objection": "This is defense tech first and commercial maybe later. I don't want my savings tied to drones for the Army, and a $106M valuation on about $1M in revenue feels like I'd be paying for a story.",
+  "would_change_my_mind": "If they put the commercial side first, like maritime rescue or public safety, with paying civilian customers, and priced it nearer a $30-40M valuation, I might put in $250.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.5,
+  "price_too_expensive": 3.5
+}

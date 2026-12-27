@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store is a clever hook, but $3,000 for a theme refresh is a lot when I can find Shopify designers on Upwork and Fiverr for under a grand. Nothing in this email shows me it will sell more rather than just look nicer, so I'd get a few cheaper quotes before even replying.",
+  "objection": "Will a new design actually lift my sales, or am I paying $3,000 for a prettier store and a speed report? The guarantees cover approving a design and mobile speed, not conversions or revenue.",
+  "would_change_my_mind": "Real before-and-after conversion numbers from stores my size, or a guarantee tied to sales or conversion rate, plus a price closer to $1,500.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

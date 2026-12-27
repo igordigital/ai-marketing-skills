@@ -1,0 +1,13 @@
+{
+  "id": "P099",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Seven days for a full redesign sounds too good to be true, and nothing here shows me it will lift my conversion rate. Most of my sales come from repeat customers and Instagram, so I can't see the $3,000 paying back.",
+  "objection": "They guarantee a faster mobile store, not more sales. Faster is nice, but I spend when I can see the payback, and I don't see a number on conversion or revenue anywhere.",
+  "would_change_my_mind": "Before-and-after conversion rate figures from stores like mine, ideally with a guarantee tied to conversion rate rather than just speed.",
+  "price_too_cheap": 800,
+  "price_cheap": 1500,
+  "price_expensive": 3000,
+  "price_too_expensive": 5000
+}

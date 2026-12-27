@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "This is a military drone launcher with Army, Air Force and Space Force contracts, and I keep weapons and military stuff out of my portfolio, so I'm putting in $0. On top of that I honestly couldn't judge the tech, and $106M feels huge for a company with about $1M in revenue.",
+  "objection": "It's military first, and drones launched off moving vehicles are pretty clearly for combat use. I don't want my money backing that, whatever the returns.",
+  "would_change_my_mind": "If it were only a civilian company, like search-and-rescue, maritime safety or public-safety drones, with no defense customers, I might put in about $250.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.0,
+  "price_expensive": 3.5,
+  "price_too_expensive": 4.5
+}

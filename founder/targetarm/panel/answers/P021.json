@@ -1,0 +1,13 @@
+{
+  "id": "P021",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Real Army, Air Force and Space Force contracts and soldiers already training with it are what I want my money backing, so I'd put in $250, a small amount I can afford to lose. It's a mission cheque, not a bet I expect to beat my index funds.",
+  "objection": "$106 million for a company with about $1 million in revenue feels steep, and I'm not convinced a small startup won't get squeezed out or copied once the big defense primes decide they want this business.",
+  "would_change_my_mind": "If the Army's pricing request doesn't turn into an actual production order within the next year or so, I'd hold off on putting in anything more.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 3.0,
+  "price_expensive": 4.5,
+  "price_too_expensive": 6.0
+}

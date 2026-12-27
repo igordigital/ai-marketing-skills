@@ -1,0 +1,13 @@
+{
+  "id": "P023",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I'd put in $0. A $106M pre-money on about $1M of trailing revenue is roughly 100 times sales, mostly from R&D contracts rather than a production order, and at 65 I'm not locking money into common stock I can't sell for years at that price.",
+  "objection": "The valuation is priced like the Army has already bought it, but 'requested pricing' is not a program of record. On top of that it's illiquid common stock, I'd sit behind preferred investors like Techstars and D3VC, and calling $106M 'reduced' doesn't make it cheap.",
+  "would_change_my_mind": "A signed production contract or program of record in the Form C, with audited financials showing revenue heading toward $5M+, or a valuation closer to $30-40M.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.5,
+  "price_too_expensive": 3.5
+}

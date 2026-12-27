@@ -1,0 +1,13 @@
+{
+  "id": "P079",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "The mock-up looks nice, but nothing here tells me it will lift my conversion rate, and $3,000 for a prettier store with no payback math is a hard sell when a $350 theme and a couple of weekends gets me most of the way there.",
+  "objection": "The guarantee covers mobile speed and the design direction, not sales. I'd be paying $3k for looks and hoping my conversion rate moves, with no way to prove it was worth it.",
+  "would_change_my_mind": "Before-and-after conversion rate numbers from similar-sized stores, or a guarantee tied to conversion rate going up within 60 days.",
+  "price_too_cheap": 500,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

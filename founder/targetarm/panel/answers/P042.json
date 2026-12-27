@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "This is exactly the kind of company I want my money behind: Army, Air Force and Space Force contracts and soldiers already training with it. I'd put in $250, a small cheque, because I believe in the mission more than the price.",
+  "objection": "A $106 million valuation on about $1 million in revenue is steep, and only 26 investors and $101K raised makes me wonder what the bigger money knows that I don't.",
+  "would_change_my_mind": "If I learned the Army pricing request went nowhere, or the Techstars and D3VC backers didn't put more money into this round, I'd skip it.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.5,
+  "price_expensive": 4.5,
+  "price_too_expensive": 6.0
+}

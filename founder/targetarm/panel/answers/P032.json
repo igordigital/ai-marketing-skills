@@ -1,0 +1,13 @@
+{
+  "id": "P032",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I screen out weapons and military companies, and this one says outright it's military first, with commercial use 'later'. So I'm putting in $0, and even setting ethics aside, $106M pre-money on $1M of revenue that's mostly R&D contracts doesn't tempt me.",
+  "objection": "The business depends on defense customers, and I don't invest in that. On top of that, R&D contracts aren't procurement. 'The Army requested pricing' isn't an order, and defense revenue comes in slow and lumpy.",
+  "would_change_my_mind": "If they pivoted to civilian uses first (maritime rescue, public safety, logistics), had real commercial customers paying for it, and put clear limits on weapons use, I'd look again.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 1.5,
+  "price_expensive": 2.5,
+  "price_too_expensive": 3.5
+}

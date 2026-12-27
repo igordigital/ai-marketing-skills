@@ -1,0 +1,13 @@
+{
+  "id": "P024",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A $106M pre-money on about $1M of trailing revenue is over 100x sales, and the 'reduced from $125M' framing doesn't make it cheap, so I'm putting in $0 and passing.",
+  "objection": "Most of that traction is R&D contracts and non-dilutive grants, which aren't procurement. Defense buying is slow and lumpy, and 'the Army has requested pricing' is not an order, so the valuation already assumes years of success.",
+  "would_change_my_mind": "A real production or procurement contract with revenue scaling toward $10M+, or the valuation cut to something like 15-20x current revenue.",
+  "price_too_cheap": 0.25,
+  "price_cheap": 0.6,
+  "price_expensive": 1.5,
+  "price_too_expensive": 2.5
+}

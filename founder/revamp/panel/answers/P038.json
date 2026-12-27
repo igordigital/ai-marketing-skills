@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up is a nice touch, but it's still a cold email from people I've never heard of, and nothing in it tells me what a redesign does to conversion rate. I can't see the payback, so I'm not putting $3,000 and my live store into it this week.",
+  "objection": "Seven days sounds too good to be true, and 'faster on mobile' is not the same as more sales. They guarantee speed, not conversion, and that's the number I actually care about.",
+  "would_change_my_mind": "Before-and-after conversion rate and revenue data from three or four Shopify stores my size that I can verify, or a guarantee tied to conversion rate instead of page speed.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 5000,
+  "price_too_expensive": 9000
+}

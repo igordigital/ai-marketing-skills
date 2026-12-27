@@ -1,0 +1,13 @@
+{
+  "id": "P082",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up with my own logo caught my eye, I'll admit, but my shop floor is where most of my money comes from and Shopify is the side channel. $3,000 is a lot for that when I could buy a nice premium theme for a few hundred and tweak it myself. I'm picky enough about design that I'd rather control it anyway.",
+  "objection": "An AI-first process sounds like a template with a nice mock-up on top. I'm not sure a senior designer will really get my brand's look in a week, and I don't see why it's worth ten times the price of a good theme.",
+  "would_change_my_mind": "Proof it pays back: before-and-after numbers from stores like mine showing my Meta ad traffic converts better after the revamp, plus a portfolio of their designs that actually matches my taste. And a price closer to $1,500.",
+  "price_too_cheap": 400,
+  "price_cheap": 900,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

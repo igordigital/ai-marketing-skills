@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A $106 million valuation on about $1 million in revenue is over 100 times sales, and I've already lost money on crowdfunding deals priced on hope. I'd put $0 in; my savings stay in index funds.",
+  "objection": "The price is way ahead of the business. It's still mostly R&D contracts, the Army has only asked for pricing and hasn't bought, and with just $101K from 26 people I'd be stuck holding shares I can't sell for years.",
+  "would_change_my_mind": "A signed production order from the military plus a valuation closer to $30-40M. If both happened I might put in $500.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.0,
+  "price_too_expensive": 3.0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "The traction is real, but this is a military-first company and I'm not comfortable putting my money into military technology, so I'm putting in $0. I spread small cheques across lots of startups, and plenty of them don't make me uneasy.",
+  "objection": "It's built for the Army, Air Force and Space Force first, and I don't want my portfolio funding military hardware, whatever the returns. On top of that, $106M pre-money is a lot for a company with about $1M in revenue.",
+  "would_change_my_mind": "If they went commercial first, with maritime, logistics, public safety or oil & gas as the core business, I'd put in a small amount like $250.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.0,
+  "price_expensive": 3.5,
+  "price_too_expensive": 4.5
+}

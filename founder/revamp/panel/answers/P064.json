@@ -1,0 +1,13 @@
+{
+  "id": "P064",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "It's a side store doing well under $150k, so $3,000 is a real share of my yearly profit and nothing here shows me what it adds to conversion rate. A nice mock-up isn't a payback number, and I can swap in a $350 premium theme myself on a Sunday.",
+  "objection": "There's no promise on conversion, only on speed. If my conversion rate doesn't move I've paid $3k for a new look, and 'AI-first' makes me think it'll end up looking like every other store.",
+  "would_change_my_mind": "A guarantee tied to conversion rate (like a partial refund if CVR isn't up after 60 days), or real before-and-after conversion data from stores my size, at closer to $1,500.",
+  "price_too_cheap": 400,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3000
+}

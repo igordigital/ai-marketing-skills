@@ -1,0 +1,13 @@
+{
+  "id": "P071",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The online store is my second channel, so three grand has to earn itself back in conversion, and nothing here shows me it will. A faster site and a nicer mock-up aren't a payback number, and a full redesign in seven days sounds like a template with my logo on it.",
+  "objection": "They guarantee speed, not sales. I watch conversion rate and ROAS, and nobody is promising either will move, so I'd be paying $3,000 for something I can't measure.",
+  "would_change_my_mind": "Before-and-after conversion numbers from stores my size, or a guarantee tied to conversion rate, e.g. part of the balance refunded if conversion doesn't go up within 60 days.",
+  "price_too_cheap": 500,
+  "price_cheap": 1200,
+  "price_expensive": 2200,
+  "price_too_expensive": 3500
+}

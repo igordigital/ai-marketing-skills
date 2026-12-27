@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up is nice but a pretty homepage isn't a business case. A cold email promising a full redesign in seven days gives me no conversion numbers, and I'm not risking a store that already sells on a stranger's word.",
+  "objection": "Seven days sounds too good to be true, and nothing here says what happens to my conversion rate. A redesign that looks better but converts worse costs me far more than $3,000.",
+  "would_change_my_mind": "Real before-and-after conversion rate and revenue figures from three or four stores my size, ideally ones I can check, plus a guarantee tied to conversion and not just page speed.",
+  "price_too_cheap": 1200,
+  "price_cheap": 2500,
+  "price_expensive": 5000,
+  "price_too_expensive": 8000
+}

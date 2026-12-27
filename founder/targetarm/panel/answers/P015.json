@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "other",
+  "reason": "Drone launch and recovery from moving vehicles is exactly the defense-drone wave I'm already watching, and real Army contracts plus $1M+ revenue beat most crowdfunding decks. I'd put in $500 as a small bet, not more, because $106M on about $1M of revenue is steep.",
+  "objection": "Only 26 investors and $101K raised, and they already had to cut the valuation from $125M. If the drone crowd and the big VCs aren't piling in, what do they know that I don't?",
+  "would_change_my_mind": "Seeing the Army pricing request turn into an actual production order, or a big name leading the round; without either I'd stay at $500, and if the round stays stuck I might skip it entirely.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 2.75,
+  "price_expensive": 4.5,
+  "price_too_expensive": 6
+}

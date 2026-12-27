@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "$106M pre-money on roughly $1M of trailing revenue is about 100x sales for a hardware company still waiting on a production order, so I'd invest $0 and keep the money in my index funds. The 'reduced from $125M' framing doesn't make it cheap, and only 26 investors and $101K raised tells me the crowd isn't biting either.",
+  "objection": "Common stock at this valuation in a capital-hungry military hardware business means later VC rounds will dilute me hard, and I have no protection, no liquidity and no path to an exit I can see.",
+  "would_change_my_mind": "A signed Army production contract with dollar value in the Form C, plus a valuation closer to $30-40M or preferred terms with pro-rata rights.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.5,
+  "price_expensive": 2.75,
+  "price_too_expensive": 3.75
+}

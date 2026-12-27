@@ -1,0 +1,13 @@
+{
+  "id": "P031",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've already paid someone for a website that ran late and never got finished, and $3,000 is a big bite out of a side business that mostly sells to repeat customers on Instagram. The mock-up is a nice touch, but I'd rather buy a theme for a few hundred bucks and do it myself than get burned again.",
+  "objection": "'Live in 7 days' is exactly what the last person promised me. Half the money is gone the minute I approve a design, and after that the only guarantee is about mobile speed, not about it actually getting finished on time or making me any more sales.",
+  "would_change_my_mind": "Pay nothing until it's live and I've signed off, or get my money back if it misses day 7, plus a price closer to $1,000 to $1,500 for a store my size.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

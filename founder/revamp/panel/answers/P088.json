@@ -1,0 +1,13 @@
+{
+  "id": "P088",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is a big chunk of what this side store brings in, and I built the thing myself in the first place. I'd rather buy a $300 theme and spend a few weekends on it.",
+  "objection": "$3,000 for something I'm fairly sure I can do myself with a new theme and some Saturdays. I don't see how a redesign earns that back on a store my size.",
+  "would_change_my_mind": "A version under $1,000, or proof from stores my size that the redesign paid for itself in sales within a few months.",
+  "price_too_cheap": 200,
+  "price_cheap": 500,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

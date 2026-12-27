@@ -1,0 +1,13 @@
+{
+  "id": "P037",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Launching and recovering drones from moving vehicles is exactly the kind of thing our soldiers need, and real Army contracts and $1M+ revenue tell me it's not vaporware, so I'd put in a small $500 as a mission bet. I'm keeping it small because $106M for a company doing about $1M a year is a lot to pay with common stock.",
+  "objection": "At a $106M valuation, common shares will get diluted in the later venture rounds and the preferred investors get paid first. A 'reduced' price from $125M doesn't make it cheap.",
+  "would_change_my_mind": "A signed Army production order or program of record, not just a pricing request, would make me go to $2,000-$3,000. A down round or no follow-on lead investor would make me pass.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.5,
+  "price_expensive": 4.09,
+  "price_too_expensive": 5.5
+}

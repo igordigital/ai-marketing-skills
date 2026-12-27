@@ -1,0 +1,13 @@
+{
+  "id": "P038",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "I respect what it does for soldiers, and I've got family in uniform, but my portfolio screens out military and defense-related companies, and this is military-first by its own description, so I'd invest $0. On top of that, a $106M valuation on about $1M of revenue, with only 26 people in, doesn't make me want to bend my rules.",
+  "objection": "It's a defense company first. Commercial uses are a 'later' promise, and the valuation is pricing in Army contracts that haven't turned into production orders yet.",
+  "would_change_my_mind": "If commercial work like maritime, oil and gas or public safety became most of the revenue, with real paying customers outside the military, and the valuation came down to something closer to that revenue.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.5,
+  "price_expensive": 3.0,
+  "price_too_expensive": 4.09
+}

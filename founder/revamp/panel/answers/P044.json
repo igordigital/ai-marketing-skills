@@ -1,0 +1,13 @@
+{
+  "id": "P044",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up with my own logo is a neat trick, but it's one more cold email from people I've never heard of, and I'm buried in orders. I'm not handing my live store to a stranger in my busiest stretch because a picture looked nice.",
+  "objection": "Who are these people? No names, no stores they've done, no reviews. 'Proprietary AI-first process' sounds like a template plus ChatGPT, and if they break checkout during launch week it costs me more than $3,000.",
+  "would_change_my_mind": "Three or four live Shopify stores at my size they've redesigned, with owners I can actually contact, plus a short call where I see who the senior designer is. A referral from another store owner would do it fastest.",
+  "price_too_cheap": 1000,
+  "price_cheap": 2500,
+  "price_expensive": 6000,
+  "price_too_expensive": 10000
+}

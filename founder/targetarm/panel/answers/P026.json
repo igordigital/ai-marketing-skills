@@ -1,0 +1,13 @@
+{
+  "id": "P026",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "This is military-first: Army, Air Force and Space Force contracts, soldiers training with it, and the Army asking for pricing. I screen out weapons and military companies, so I'd put $0 in no matter how good the traction looks.",
+  "objection": "Its main customer and its money come from the military, and drone launch-and-recovery for the Army is exactly the kind of thing I don't want my money behind. On top of that I can't really judge the tech, and $106M is a lot for a company doing about $1M a year in revenue.",
+  "would_change_my_mind": "If it actually became a civilian company first, with maritime, search-and-rescue or public-safety customers as the main business and the defense work a small side, I'd take another look.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.0,
+  "price_expensive": 3.5,
+  "price_too_expensive": 4.5
+}

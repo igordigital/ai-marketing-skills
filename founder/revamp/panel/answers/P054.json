@@ -1,0 +1,13 @@
+{
+  "id": "P054",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up with my own logo is nice, I'll admit, but $3,000 is a big chunk for a store that mostly sells to repeat customers who find me through Instagram anyway. I'm buried in orders right now, and I can't see a redesign bringing in enough new sales to justify it.",
+  "objection": "I don't know that a prettier homepage actually makes me more money when my regulars already buy from me. And even with a 7-day promise, I'd still have to find time to approve things and check everything works.",
+  "would_change_my_mind": "Hard numbers from stores like mine showing more sales after the revamp, or a price closer to $1,500 so it feels like a smaller risk.",
+  "price_too_cheap": 400,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

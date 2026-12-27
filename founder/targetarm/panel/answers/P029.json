@@ -1,0 +1,13 @@
+{
+  "id": "P029",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A $106 million valuation on about $1 million of revenue is roughly 100 times sales, and most of that revenue sounds like R&D contracts, not repeat orders. I'm investing $0; my savings stay in index funds.",
+  "objection": "They're asking a public-company-sized price for a contract-funded R&D shop, and I still don't see why the Army wouldn't eventually buy this from a big defense prime instead.",
+  "would_change_my_mind": "An actual Army production order, not just a pricing request, or a valuation closer to $30-40 million.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.0,
+  "price_too_expensive": 3.0
+}

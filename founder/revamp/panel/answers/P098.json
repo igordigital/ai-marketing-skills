@@ -1,0 +1,13 @@
+{
+  "id": "P098",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The words 'AI-first process' tell me I'm paying $3,000 for a template with my logo on it, and the mock-up looks nice but nobody has shown me it sells more. My store brings in real money, so I'm not betting it on a 7-day job from people I've never heard of.",
+  "objection": "A new design might just look nicer and cost me conversions, and 'AI' usually means generic. Faster on mobile isn't the same as more sales, and nothing here guarantees sales.",
+  "would_change_my_mind": "Before-and-after conversion numbers from stores my size, plus a guarantee tied to conversion rate rather than speed, and a call with the actual senior designer.",
+  "price_too_cheap": 1500,
+  "price_cheap": 4000,
+  "price_expensive": 8000,
+  "price_too_expensive": 15000
+}

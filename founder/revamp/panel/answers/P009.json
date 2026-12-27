@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up of my own store got my attention and the payment terms are fair, but this is a cold email promising seven days, and the last 'quick' redesign I paid for dragged on for months. I'm not handing my main sales channel to people I can't vet, so I'll save the email for now, not sign.",
+  "objection": "Seven days for a store doing seven figures sounds too good to be true. I want to know who this 'senior designer' is and whether 'AI-first' just means a template with my logo on it.",
+  "would_change_my_mind": "Live stores from three or four past clients at my revenue level, plus a call with one of those owners who'd tell me it really launched on day 7 and didn't hurt conversion.",
+  "price_too_cheap": 1500,
+  "price_cheap": 3500,
+  "price_expensive": 12000,
+  "price_too_expensive": 25000
+}

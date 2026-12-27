@@ -1,0 +1,13 @@
+{
+  "id": "P039",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up with my own logo caught my eye, but $3,000 is more than I'd ever pay without getting a few quotes first. I can find a Shopify theme designer on Upwork or Fiverr for under a grand, and I'm not paying extra for an 'AI-first process' when the store is still making sales.",
+  "objection": "$3,000 is a lot for a small store like mine, and I have no idea whether a redesign will bring in enough extra sales to pay for itself. The 'from' in 'from $3,000' also tells me the real number will be higher.",
+  "would_change_my_mind": "A firm price around $1,200-$1,500 with no add-ons, or a guarantee tied to conversion rate instead of just speed, so I'm not paying for something that only looks nicer.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

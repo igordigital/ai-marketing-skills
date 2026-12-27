@@ -1,0 +1,13 @@
+{
+  "id": "P030",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "The mock-up of my own store honestly looks good, but we're heading into busy season and I can't take on a site project while I'm packing orders and answering customers. Even 'approve one direction on Day 2' means time I don't have, and I won't risk the store changing in the middle of my best weeks.",
+  "objection": "Bad timing. I can't babysit a redesign during my busiest stretch, and if anything breaks with checkout or my apps I'll be the one fixing it at midnight. Three grand is real money too when I don't know it'll actually sell more.",
+  "would_change_my_mind": "Let me book a slot for right after the season, with the X-ray showing how many sales the current site is actually losing so I know the $3,000 pays back.",
+  "price_too_cheap": 600,
+  "price_cheap": 1500,
+  "price_expensive": 3000,
+  "price_too_expensive": 5000
+}

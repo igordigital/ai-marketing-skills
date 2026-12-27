@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I built this store myself and it makes real money; a cold email promising a full redesign in 7 days from a team I've never heard of is exactly how people tank their Google rankings and break their apps. The mock-up is a nice touch, but I'd rather spend a few weekends fixing what I don't like than hand it over.",
+  "objection": "Seven days is fast, and 'AI-first' sounds like a template job. Rollback helps if the store looks broken, but if my traffic drops three weeks later because something changed with SEO, a 30-day fix window and a speed guarantee don't get my rankings back.",
+  "would_change_my_mind": "A guarantee tied to organic traffic and conversion rate (refund or free fixes if they drop over 60-90 days), plus three or four case studies from stores my size with before-and-after Search Console data I can verify.",
+  "price_too_cheap": 800,
+  "price_cheap": 1500,
+  "price_expensive": 3000,
+  "price_too_expensive": 6000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P073",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "quality",
+  "reason": "The mock-up is clever, but it looks like a nicer template with my logo on it, and 'AI-first' tells me I'll end up looking like every other Shopify store. For a side business, $3,000 is real money to spend on something that might not look like my brand.",
+  "objection": "AI-driven design gets you something clean and generic, and the whole point of my store is that it looks like me. A week doesn't feel like enough time for a picky person like me to get it right.",
+  "would_change_my_mind": "A portfolio of past revamps that all look clearly different from each other and on-brand, plus a call with the actual senior designer before I pay anything.",
+  "price_too_cheap": 600,
+  "price_cheap": 1200,
+  "price_expensive": 2500,
+  "price_too_expensive": 4000
+}

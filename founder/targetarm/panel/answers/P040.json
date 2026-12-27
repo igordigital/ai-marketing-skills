@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I'd invest $0. I've lost money on crowdfunding before, and paying about 100 times last year's $1M revenue for a drone-launching arm I can't judge myself is exactly the kind of bet that burned me. Calling it a 'reduced' valuation doesn't make $106M cheap.",
+  "objection": "I don't understand the technology or the defense buying process well enough to know whether 'the Army requested pricing' means real orders are coming. Without that, I can't justify the valuation, and I'd be stuck with shares I can't sell for years.",
+  "would_change_my_mind": "A signed production contract or purchase order from the military, not just R&D contracts, plus a valuation closer to $40-50M.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.75,
+  "price_expensive": 2.75,
+  "price_too_expensive": 3.5
+}

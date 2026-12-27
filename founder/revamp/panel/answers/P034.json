@@ -1,0 +1,13 @@
+{
+  "id": "P034",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store looks nice, I'll admit, but $3,000 is a big chunk of what I make, and the website isn't even where most of my sales come from. My regulars and Instagram keep the shop going, so the money goes to stock first.",
+  "objection": "I can't see how a prettier site earns back $3,000 when most of my customers already know me and buy in the shop or through Instagram.",
+  "would_change_my_mind": "A much smaller price, around $1,000, or proof from a shop like mine that the redesign actually brought in more online orders.",
+  "price_too_cheap": 250,
+  "price_cheap": 600,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

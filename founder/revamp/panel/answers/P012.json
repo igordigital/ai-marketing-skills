@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "A cold email promising a full redesign in seven days from someone I've never heard of reads like every other agency pitch in my inbox. The mock-up is a nice touch, but I can't risk my store breaking in the middle of shipping orders on the word of a stranger.",
+  "objection": "Seven days sounds too good to be true. Either corners get cut or I end up spending my evenings answering their questions and fixing things after launch, and I don't have that time.",
+  "would_change_my_mind": "Seeing two or three real stores like mine they've done, with owners I could actually contact, plus their sales numbers before and after the revamp.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 4000,
+  "price_too_expensive": 7000
+}

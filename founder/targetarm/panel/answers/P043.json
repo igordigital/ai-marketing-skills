@@ -1,0 +1,13 @@
+{
+  "id": "P043",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Drones and defense are exactly the space I want exposure to, but $106M pre-money on about $1M of revenue that is mostly R&D contracts is priced like it already won a program of record. I'd put $0 in at this price; I'd maybe do $1,000 to $2,000 if the valuation made sense.",
+  "objection": "Defense contracts are slow and lumpy, and R&D money is not procurement. 'The Army requested pricing' is not an order, and only 26 investors and $101K raised tells me the crowd isn't biting either.",
+  "would_change_my_mind": "A signed production or procurement contract with a real dollar figure, or a valuation closer to $40-50M.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.6,
+  "price_expensive": 2.75,
+  "price_too_expensive": 3.6
+}

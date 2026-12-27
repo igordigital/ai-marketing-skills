@@ -1,0 +1,13 @@
+{
+  "id": "P070",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "It's a cold email from people I've never heard of, and I delete those without thinking. The mock-up with my logo is clever, but my sales come from repeat customers and Instagram, so I'm not handing $3,000 and my store to strangers who say they can do it in a week.",
+  "objection": "Seven days for a senior designer to redo a working store sounds too good to be true. I'd worry it's an AI template with my logo on it and that something breaks with my apps or my regulars.",
+  "would_change_my_mind": "A recommendation from a store owner I actually know or follow, with live before-and-after stores and real sales numbers I can check myself.",
+  "price_too_cheap": 800,
+  "price_cheap": 1800,
+  "price_expensive": 4500,
+  "price_too_expensive": 7500
+}

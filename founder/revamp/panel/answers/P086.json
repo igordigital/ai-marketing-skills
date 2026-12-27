@@ -1,0 +1,13 @@
+{
+  "id": "P086",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I built this store myself and I'd rather spend a couple of weekends tweaking the theme than hand $3,000 to someone I found in my inbox. The mock-up is a nice trick, but I can see what they changed and do most of it myself.",
+  "objection": "I don't trust that a 7-day 'AI-first' job beats what I can do on my own, and I've no proof it'll lift conversions on my Meta traffic. $3,000 is real money I'd rather put into ads that I know return.",
+  "would_change_my_mind": "Hard numbers from stores like mine showing a conversion-rate lift after the revamp, ideally with a guarantee tied to conversion, not just mobile speed.",
+  "price_too_cheap": 400,
+  "price_cheap": 900,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P074",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I built this store myself and I'd rather spend a few weekends tweaking a new theme than hand over $3,000 on top of what I already put into Meta ads. The mock-up is nice, but I can't tell it would earn back $3,000 for a side business my size.",
+  "objection": "$3,000 is a big chunk of what a small store like mine clears, and nothing proves the redesign would actually sell more rather than just look newer.",
+  "would_change_my_mind": "A cheaper version around $1,000, or a guarantee tied to my conversion rate instead of just mobile speed.",
+  "price_too_cheap": 200,
+  "price_cheap": 600,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

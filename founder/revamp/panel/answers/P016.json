@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store got my attention, and the rollback and same-URLs promise covers my SEO fear better than most pitches. But $3,000 for something I can find on Upwork for $800-1,500 isn't something I'd sign from a cold email without getting two other quotes first.",
+  "objection": "I can't tell what I'm paying for over a Fiverr Shopify designer except the 'AI-first' label, and 'from $3,000' makes me think the real number climbs once they see my apps.",
+  "would_change_my_mind": "A fixed all-in price around $1,500-2,000, plus proof from a couple of stores my size that kept their Google traffic after the switch.",
+  "price_too_cheap": 400,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

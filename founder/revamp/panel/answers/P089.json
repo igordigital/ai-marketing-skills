@@ -1,0 +1,13 @@
+{
+  "id": "P089",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "It's an unsolicited email from people I've never heard of, and those get deleted. Even if the mock-up caught my eye, $3,000 is a lot to hand a stranger for a store that isn't even my main channel.",
+  "objection": "I don't know these people, and I'm scared a redesign will tank my Google rankings or break the apps I depend on. Promises about rollback in a cold email don't reassure me.",
+  "would_change_my_mind": "A recommendation from another shop owner I actually know who used them and kept their rankings, plus a price closer to $1,000 since online is my side channel.",
+  "price_too_cheap": 300,
+  "price_cheap": 800,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

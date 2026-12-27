@@ -1,0 +1,13 @@
+{
+  "id": "P045",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "$3,000 is about a fifth of what this side store even takes in a good month, and it's one more cold email pitching 'AI-first'. The mock-up was a neat trick, but it looked like every other Dawn-theme store out there.",
+  "objection": "AI design will look generic, like every other store, and I'd be paying $3k for a template with my logo slapped on it, with nothing showing it'll actually sell more.",
+  "would_change_my_mind": "Before-and-after conversion numbers from real stores my size that I could check, plus a price under about $1,200 or paying only if sales go up.",
+  "price_too_cheap": 300,
+  "price_cheap": 700,
+  "price_expensive": 1500,
+  "price_too_expensive": 2500
+}

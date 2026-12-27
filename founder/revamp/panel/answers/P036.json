@@ -1,0 +1,13 @@
+{
+  "id": "P036",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I built this store myself and I'd rather give up a few weekends than $3,000. The mock-up is nice, but I could pick a newer theme and rebuild it myself for a couple hundred bucks.",
+  "objection": "Seven days sounds too good to be true. 'AI-first' makes me think it's a template job with my logo dropped in, and I'd be paying $3,000 for something I could do myself.",
+  "would_change_my_mind": "Hard numbers from stores my size showing the revamp paid for itself in extra sales within a few months, plus a lower price, around $1,500.",
+  "price_too_cheap": 400,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3500
+}

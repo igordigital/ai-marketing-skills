@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Drones and defense are exactly where I want a little money, and with my family's military ties, real Army contracts and soldiers actually training on it mean more to me than a slick pitch deck. I'd put in $300, a small bet, not the $1,000 I'd put into something priced sensibly.",
+  "objection": "$106 million for about a million in revenue is a rich price, and the 'reduced from $125M' framing feels like a sales trick. Only 26 investors so far makes me wonder if others see the same thing.",
+  "would_change_my_mind": "Seeing the Army's pricing request turn into an actual production order would get me to invest more; learning the R&D contracts are small one-offs with no path to procurement would make me walk away.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.5,
+  "price_expensive": 4.25,
+  "price_too_expensive": 5.5
+}

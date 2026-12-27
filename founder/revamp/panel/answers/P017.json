@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up with my own logo got a second look, which is more than most cold emails get, but it's still a cold email promising a full redesign in seven days. I've got orders and stock to deal with and no time to babysit an agency I've never heard of that might break checkout.",
+  "objection": "Seven days for a store doing seven figures sounds too good to be true. Either they're slapping a template on it or I'll be the one doing the real work answering their questions all week, and if conversion drops I lose way more than $3,000.",
+  "would_change_my_mind": "A call where they show me two or three live stores of my size they revamped, with real before-and-after conversion numbers and an owner I can actually talk to, plus proof it takes under an hour of my time all week.",
+  "price_too_cheap": 1000,
+  "price_cheap": 2500,
+  "price_expensive": 7000,
+  "price_too_expensive": 15000
+}

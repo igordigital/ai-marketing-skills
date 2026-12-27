@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my store honestly looks nice, and I do care how it looks, but online is my side channel. The shop floor pays the bills, so $3,000 for the website is hard to justify right now.",
+  "objection": "$3,000 is a lot for a small store like mine when most of my sales happen in person, and 'AI-first' makes me wonder whether I'm getting a real designer's taste or a template with my logo on it.",
+  "would_change_my_mind": "A lighter package around $1,200-$1,500 that covers just the homepage and product pages, plus a portfolio of real stores they've done with a look I actually like.",
+  "price_too_cheap": 400,
+  "price_cheap": 900,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

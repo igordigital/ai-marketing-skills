@@ -1,0 +1,13 @@
+{
+  "id": "P055",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up is nice, but most of my sales come from repeat customers and Instagram, so I can't see how a prettier homepage pays back $3,000. Nothing here promises or shows a conversion lift, only a faster mobile site.",
+  "objection": "'AI-first' tells me it'll end up looking like every other template store, and I have no numbers showing their redesigns actually raised conversion rate for stores like mine.",
+  "would_change_my_mind": "Before-and-after conversion rate data from three or four similar-sized stores, or a guarantee tied to conversion rate rather than just page speed.",
+  "price_too_cheap": 600,
+  "price_cheap": 1500,
+  "price_expensive": 3000,
+  "price_too_expensive": 5000
+}

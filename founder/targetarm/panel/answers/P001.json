@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The military contracts are real, but $106M pre-money on about $1M of revenue is roughly 100x sales, and the 'reduced from $125M' framing reads like a markdown sticker, not a bargain. I'd put my usual $250 into something priced closer to what it actually earns, so $0 here.",
+  "objection": "Only 26 investors and $101K raised tells me the newsletter crowd isn't biting either, and at this valuation even a decent exit barely returns my money while I can't sell the shares for years.",
+  "would_change_my_mind": "A valuation under about $40M, or a signed Army production order instead of a pricing request.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.5,
+  "price_expensive": 3.0,
+  "price_too_expensive": 4.0
+}

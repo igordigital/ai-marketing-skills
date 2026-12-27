@@ -1,0 +1,212 @@
+{
+ "business": "Target Arm Wefunder raise (Reg CF, common stock): robotic systems that launch and recover drones from moving vehicles and vessels",
+ "seed": 398548,
+ "dealt": 50,
+ "answered": 50,
+ "skipped": [],
+ "buys": 17,
+ "passes": 33,
+ "buy_rate": 0.34,
+ "by_segment": [
+  [
+   "Young retail investor, first crowdfunding cheques",
+   15,
+   0.4666666666666667
+  ],
+  [
+   "Retiree or near-retiree investing savings",
+   7,
+   0.42857142857142855
+  ],
+  [
+   "Accredited or near-accredited investor, sizeable portfolio",
+   10,
+   0.3
+  ],
+  [
+   "Mid-career professional with a small angel/crowdfunding portfolio",
+   18,
+   0.2222222222222222
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Tech/trend chaser",
+   8,
+   0.875
+  ],
+  [
+   "Mission / patriot investor",
+   8,
+   0.875
+  ],
+  [
+   "Portfolio spreader",
+   7,
+   0.42857142857142855
+  ],
+  [
+   "Due-diligence reader",
+   7,
+   0.0
+  ],
+  [
+   "Valuation hawk",
+   8,
+   0.0
+  ],
+  [
+   "Liquidity worrier",
+   2,
+   0.0
+  ],
+  [
+   "Values-screened investor",
+   5,
+   0.0
+  ],
+  [
+   "Burned before",
+   5,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $79,000",
+   16,
+   0.4375
+  ],
+  [
+   "$79,000 to $170,000",
+   17,
+   0.35294117647058826
+  ],
+  [
+   "$170,000 and up",
+   17,
+   0.23529411764705882
+  ]
+ ],
+ "why_not": [
+  [
+   "price",
+   22,
+   [
+    "The military contracts are real, but $106M pre-money on about $1M of revenue is roughly 100x sales, and the 'reduced from $125M' framing reads like a markdown sticker, not a bargain. I'd put my usual $250 into something priced closer to what it actually earns, so $0 here.",
+    "I like the tech and the Army contracts are real signal, but $106M pre-money on about $1M of trailing revenue is over 100x sales for a hardware company that still has to win a production contract against the primes. Only $101K from 26 investors so far also tells me the market isn't buying that number either, so I'm putting $0 in this round."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "values",
+   10,
+   [
+    "The traction is real, but this is a military-first company and I'm not comfortable putting my money into military technology, so I'm putting in $0. I spread small cheques across lots of startups, and plenty of them don't make me uneasy.",
+    "This is a military drone launcher with Army, Air Force and Space Force contracts, and I keep weapons and military stuff out of my portfolio, so I'm putting in $0. On top of that I honestly couldn't judge the tech, and $106M feels huge for a company with about $1M in revenue."
+   ],
+   [
+    "P012",
+    "P014"
+   ]
+  ],
+  [
+   "trust",
+   1,
+   [
+    "I'd put $0 in. At 68 I can't tie money up for years in a company I can't sell out of, and $1M of revenue at a $106M valuation, mostly from R&D contracts, isn't a business I can justify over my index funds."
+   ],
+   [
+    "P016"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "values",
+   10,
+   [
+    "Real Army, Air Force and Space Force contracts and soldiers actually training with it is the kind of company I want my money behind, so I'd put in $250, small, because a hundred million valuation on about a million in revenue is rich for me.",
+    "Drones and defense are exactly where I want a little money, and with my family's military ties, real Army contracts and soldiers actually training on it mean more to me than a slick pitch deck. I'd put in $300, a small bet, not the $1,000 I'd put into something priced sensibly."
+   ],
+   [
+    "P006",
+    "P007"
+   ]
+  ],
+  [
+   "need",
+   3,
+   [
+    "Military drones and robotics are exactly where I want a little skin in the game, and Army contracts plus a repeat founder beat most of what lands in my inbox. I'd put in $250, a lottery ticket and not a real bet, because the valuation still bugs me.",
+    "Drones and defense are exactly what I watch every day, and Army soldiers training on it plus the Army asking for pricing is more than most crowdfunding pitches have. I'd put in $300, a small bet I can afford to lose, not real money."
+   ],
+   [
+    "P008",
+    "P031"
+   ]
+  ],
+  [
+   "other",
+   3,
+   [
+    "Drones and defense tech are exactly where I want a little skin in the game, and real Army and Space Force contracts plus $1M in revenue make it more than a slide deck. I'd put in $250 as a lottery ticket, not real savings.",
+    "Drone launch and recovery from moving vehicles is exactly the defense-drone wave I'm already watching, and real Army contracts plus $1M+ revenue beat most crowdfunding decks. I'd put in $500 as a small bet, not more, because $106M on about $1M of revenue is steep."
+   ],
+   [
+    "P013",
+    "P015"
+   ]
+  ],
+  [
+   "timing",
+   1,
+   [
+    "Drone defense is the hottest thing in my feed right now, and real Army contracts plus $1M revenue make this more than a slide deck, so I'd put in a small $500 as a lottery ticket in the sector. I'm not going bigger, because $106M for a company doing about $1M a year is a steep price even after the 'discount.'"
+   ],
+   [
+    "P005"
+   ]
+  ]
+ ],
+ "flip": [
+  "A valuation under about $40M, or a signed Army production order instead of a pricing request.",
+  "A signed production or program-of-record contract (not R&D) shown in the Form C financials, or a valuation closer to $30-40M pre-money.",
+  "A valuation under about $50M, or a signed production contract that puts revenue closer to $5-10M, so the multiple isn't absurd.",
+  "A valuation closer to $25-30M, or a signed production contract that puts revenue near $10M a year at this price.",
+  "A real Army production contract or program-of-record order, not just a request for pricing, plus a valuation closer to $30-40M. Then I might put in $500.",
+  "If they went commercial first, with maritime, logistics, public safety or oil & gas as the core business, I'd put in a small amount like $250.",
+  "If it were only a civilian company, like search-and-rescue, maritime safety or public-safety drones, with no defense customers, I might put in about $250.",
+  "A signed production contract with the Army, plus a valuation that reflects the revenue they actually have instead of 100 times it.",
+  "A signed production order from the military plus a valuation closer to $30-40M. If both happened I might put in $500.",
+  "If they put the commercial side first, like maritime rescue or public safety, with paying civilian customers, and priced it nearer a $30-40M valuation, I might put in $250.",
+  "A valuation closer to $20-30M, or a real production contract that pushes revenue toward $10M.",
+  "If the company led with the commercial side (maritime, logistics, public safety) as the main business instead of 'later', I'd consider a small $100-$250 cheque.",
+  "A signed production contract or program of record in the Form C, with audited financials showing revenue heading toward $5M+, or a valuation closer to $30-40M.",
+  "A real production or procurement contract with revenue scaling toward $10M+, or the valuation cut to something like 15-20x current revenue.",
+  "A valuation closer to $25-30 million, or a signed Army production order instead of a pricing request.",
+  "If it actually became a civilian company first, with maritime, search-and-rescue or public-safety customers as the main business and the defense work a small side, I'd take another look.",
+  "A signed Army production contract with dollar value in the Form C, plus a valuation closer to $30-40M or preferred terms with pro-rata rights.",
+  "A signed production contract or purchase order from the Army, with audited financials in the Form C showing revenue growing toward $5M+, or a valuation closer to $40-50M.",
+  "An actual Army production order, not just a pricing request, or a valuation closer to $30-40 million.",
+  "If they pivoted to civilian uses first (maritime rescue, public safety, logistics), had real commercial customers paying for it, and put clear limits on weapons use, I'd look again.",
+  "Proof that the commercial side (maritime, public safety, oil and gas) was the main business now, with its own revenue and customers, rather than something planned after military sales.",
+  "A signed production contract or program of record from the Army (not just a pricing request), or a valuation closer to $30-40M; then I'd put in about $1,000.",
+  "A signed procurement contract or a valuation closer to $20-30M given the revenue; then I'd put in maybe $250.",
+  "If commercial work like maritime, oil and gas or public safety became most of the revenue, with real paying customers outside the military, and the valuation came down to something closer to that revenue.",
+  "A signed production or procurement contract (a real program of record or purchase order, not more R&D money), or the valuation cut to something like $30-40M.",
+  "A signed production contract or purchase order from the military, not just R&D contracts, plus a valuation closer to $40-50M.",
+  "A signed production contract or program-of-record award, or the valuation coming down to something like $40-50M. At that point I'd put in $1,000-$2,000.",
+  "A signed production or procurement contract with a real dollar figure, or a valuation closer to $40-50M.",
+  "A real commercial line like maritime or public-safety recovery with paying non-military customers and its own revenue, plus a valuation closer to $40-50M.",
+  "A signed production or procurement order (not another R&D/SBIR award), or a valuation closer to $40-50M.",
+  "A signed Army production contract, or the valuation cut to around $30-40M. Either one would make me consider putting in $500.",
+  "Probably nothing in this round; at most, if the business were genuinely civilian-first (maritime or public safety) and priced closer to 10-15x revenue, I'd look again.",
+  "A signed Army production or program-of-record contract shown in the financials, or a valuation closer to $30-40M. Then I'd put in maybe $250."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 50
+}

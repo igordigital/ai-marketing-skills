@@ -1,0 +1,13 @@
+{
+  "id": "P048",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The rollback and keeping my URLs are the right things to say, but this is a cold email from people I've never heard of, and nothing in it shows me a conversion lift or how fast I'd earn back $3,000+. I won't let strangers touch a store that works just because the mock-up looks nice.",
+  "objection": "A faster mobile score isn't the same as more sales. They guarantee speed, not my conversion rate or my Google rankings, and if traffic drops a month after launch, 30 days of fixes won't bring it back.",
+  "would_change_my_mind": "Before-and-after numbers from three or four stores my size (conversion rate, revenue and organic traffic 60-90 days after launch) that I could check, plus a guarantee tied to conversion or rankings rather than just speed.",
+  "price_too_cheap": 1000,
+  "price_cheap": 2000,
+  "price_expensive": 4500,
+  "price_too_expensive": 8000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is a month of my ad budget, and nothing here tells me what it does to my conversion rate. A nice mock-up and a speed guarantee don't show me a payback, and I can buy a premium theme for a few hundred and set it up myself over a couple of weekends.",
+  "objection": "They guarantee speed, not sales. If my conversion rate doesn't move, I've paid $3,000 for a prettier store and I'm out the money.",
+  "would_change_my_mind": "Real before-and-after conversion numbers from comparable Shopify stores, or a guarantee tied to conversion rate (say, part of the fee back if CR doesn't improve within 60 days of launch).",
+  "price_too_cheap": 500,
+  "price_cheap": 1200,
+  "price_expensive": 2500,
+  "price_too_expensive": 4000
+}

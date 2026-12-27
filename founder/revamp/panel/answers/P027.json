@@ -1,0 +1,13 @@
+{
+  "id": "P027",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The money isn't the problem, $3,000 is a week of ad spend for me. But nothing in this email promises or shows a conversion lift. The guarantees cover the design direction and mobile speed, and neither of those is revenue. I'm not handing my live store to a cold emailer on a nice mock-up.",
+  "objection": "Will a new design actually sell more, or just look nicer? There are no before-and-after conversion numbers from comparable stores, and a pretty redesign can easily tank conversion for a month while my ads keep spending.",
+  "would_change_my_mind": "Real case studies from stores my size showing conversion rate before and after, plus an A/B test or split-traffic launch (the duplicate theme makes that possible) with a guarantee tied to conversion rather than speed.",
+  "price_too_cheap": 1200,
+  "price_cheap": 2500,
+  "price_expensive": 8000,
+  "price_too_expensive": 15000
+}

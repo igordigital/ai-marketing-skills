@@ -1,0 +1,13 @@
+{
+  "id": "P050",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "With my family's military background I like what they're building, but $106 million for a company doing about $1 million a year is roughly 100 times revenue, and I'm 67 on $46,000 a year with no time to wait ten years for an exit I can't sell out of. So I'm putting in $0 this round, not even $100.",
+  "objection": "The valuation is priced like the Army contract is already won. 'Requested pricing' isn't a purchase order, and only 26 investors and $101K tells me other careful people read the same Form C and walked away too.",
+  "would_change_my_mind": "A signed Army production or program-of-record contract shown in the financials, or a valuation closer to $30-40M. Then I'd put in maybe $250.",
+  "price_too_cheap": 0.75,
+  "price_cheap": 1.5,
+  "price_expensive": 2.75,
+  "price_too_expensive": 3.75
+}

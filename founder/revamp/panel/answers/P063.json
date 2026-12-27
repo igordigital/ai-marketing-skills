@@ -1,0 +1,13 @@
+{
+  "id": "P063",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "We're heading into our busy season and I'm not touching the storefront when most of our sales come from repeat customers who know the site. The mock-up was decent, but 'AI-first' and seven days make me worry it comes out looking generic, and our brand can't look like everyone else's.",
+  "objection": "A seven-day, AI-driven process sounds like a template with my logo on it. I'm picky about design, and I'd need to see that a senior designer actually understands my brand before I hand over my storefront.",
+  "would_change_my_mind": "A portfolio of real stores with a strong brand look that they've revamped, a call with the actual designer, and a slot booked after the busy season ends.",
+  "price_too_cheap": 1000,
+  "price_cheap": 2500,
+  "price_expensive": 7000,
+  "price_too_expensive": 12000
+}

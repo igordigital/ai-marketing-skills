@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "This is a cold email from people I've never heard of, and I delete those on reflex. A mock-up of my homepage is a neat trick, but anyone can run my site through an AI tool. I'm not letting a stranger touch a store that does seven figures just because they sent me a pretty picture.",
+  "objection": "Who are you? There's no referral, no name I know, no proof you've done this for a store my size. If a rushed 7-day rebuild hurts my conversion rate while I'm spending thousands a month on Meta, it costs me far more than $3,000.",
+  "would_change_my_mind": "A recommendation from another store owner I know or trust, plus real before-and-after conversion numbers from stores like mine. Then I'd take a call.",
+  "price_too_cheap": 1500,
+  "price_cheap": 4000,
+  "price_expensive": 9000,
+  "price_too_expensive": 15000
+}

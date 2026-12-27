@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'd put $0 in. At 68 I can't tie money up for years in a company I can't sell out of, and $1M of revenue at a $106M valuation, mostly from R&D contracts, isn't a business I can justify over my index funds.",
+  "objection": "Defense contracts are slow and lumpy, and R&D money is not procurement. 'The Army requested pricing' isn't an order, and I could be stuck holding shares I can't sell for a decade, or forever.",
+  "would_change_my_mind": "A signed production contract with the Army, plus a valuation that reflects the revenue they actually have instead of 100 times it.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.5,
+  "price_too_expensive": 3.5
+}

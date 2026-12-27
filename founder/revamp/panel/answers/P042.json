@@ -1,0 +1,13 @@
+{
+  "id": "P042",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The mock-up of my own store caught my eye, I'll give them that, but a cold email promising a full redesign in seven days reads like an agency that cuts corners. I'm buried in orders, and I can't afford a launch week where checkout or my apps break and I'm the one picking up the pieces from my phone.",
+  "objection": "Seven days sounds too good to be true. Either it's a template with my logo slapped on, or it's going to need way more of my time for approvals and fixes than they're letting on.",
+  "would_change_my_mind": "Seeing two or three live stores like mine they've actually redone, with before-and-after sales numbers, and a straight answer on how many hours I personally have to put in that week.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 4500,
+  "price_too_expensive": 7500
+}

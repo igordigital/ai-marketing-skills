@@ -1,0 +1,39 @@
+{
+  "business": "The 7-Day Store Revamp: AI-first Shopify store redesign with a senior designer, live in 7 days, from $3,000",
+  "target": "Owners of small Shopify stores (owner-run, 0-5 staff) whose storefront looks dated, who make real sales online and decide on spending themselves",
+  "where": "Online; reached by cold email or DM with a free mock-up of their own homepage",
+  "age": [26, 62],
+  "segments": [
+    {"name": "Side-business store owner, store revenue under about $150k a year", "share": 0.30, "income": [35000, 80000]},
+    {"name": "Full-time owner of a small established brand, store revenue about $150k-$1M a year", "share": 0.40, "income": [60000, 160000]},
+    {"name": "Growing brand with a small team, store revenue about $1M-$5M a year", "share": 0.20, "income": [120000, 300000]},
+    {"name": "Brick-and-mortar retailer whose Shopify store is a secondary channel", "share": 0.10, "income": [50000, 130000]}
+  ],
+  "behaviours": [
+    {"name": "DIY tinkerer", "share": 0.15, "how": "Built the store themselves with a theme and the Shopify editor, and would rather spend weekends than money."},
+    {"name": "Price shopper", "share": 0.15, "how": "Gets three quotes and checks Fiverr and Upwork before paying anyone."},
+    {"name": "Burned before", "share": 0.15, "how": "Paid an agency or freelancer for a website that ran late, went over budget or was never finished."},
+    {"name": "Numbers-driven grower", "share": 0.15, "how": "Watches conversion rate and ROAS, and spends only when they can see the payback."},
+    {"name": "Too busy to deal with it", "share": 0.15, "how": "Knows the site needs work but is buried in orders, stock and customer service."},
+    {"name": "Brand and design conscious", "share": 0.10, "how": "Cares a lot about how the brand looks and is picky about design."},
+    {"name": "AI sceptic", "share": 0.08, "how": "Distrusts anything sold as AI and assumes it will look generic."},
+    {"name": "Ignores cold outreach", "share": 0.07, "how": "Deletes unsolicited sales emails and DMs almost automatically."}
+  ],
+  "objections": [
+    "$3,000 is a lot for a small store like mine",
+    "AI design will look generic, like every other store",
+    "Who are you? This came out of nowhere in my inbox",
+    "Will a new design actually sell more, or just look nicer?",
+    "I'm scared of losing my Google rankings or breaking my apps",
+    "Seven days sounds too good to be true",
+    "I could just buy a new theme for a few hundred dollars and do it myself",
+    "Now is a bad time, we're heading into a busy season"
+  ],
+  "habits": [
+    "you run the store from your phone between packing orders",
+    "you spend a few thousand a month on Meta ads",
+    "you get several cold emails a week from agencies and app developers",
+    "you last redesigned your store several years ago",
+    "you sell mostly to repeat customers and through Instagram"
+  ]
+}

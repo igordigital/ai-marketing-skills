@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The money isn't the problem, and the mock-up of my own store did catch my eye. But this is a cold email from people I've never heard of, and the last time someone promised me a site on a deadline it ran months late and never got finished. I'm not handing my store, which is running Meta traffic every day, to a stranger on the strength of 'AI-first' and a nice picture.",
+  "objection": "Seven days sounds like a pitch line. Who is this 'senior designer', what have they actually shipped, and what happens on day 9 when it isn't done and half my money is already gone? The deposit refund only covers me if I hate the direction, not if they botch the build.",
+  "would_change_my_mind": "Two or three Shopify stores my size that they revamped, with the store owners' contact details so I can ask them myself, plus a clause that refunds me if launch slips past an agreed date.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 6000,
+  "price_too_expensive": 12000
+}

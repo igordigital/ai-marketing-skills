@@ -1,0 +1,13 @@
+{
+  "id": "P040",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "The mock-up of my own store honestly looks better than what I have, but we're heading into busy season and I can't take on approving designs and checking a new site while I'm drowning in orders. And $3,000 is a big chunk when I'm already putting a few thousand a month into Meta ads.",
+  "objection": "Changing the store right when traffic and ad spend peak scares me. If something breaks or conversions dip during my busiest weeks, that's real money gone, and I don't have time to babysit it.",
+  "would_change_my_mind": "Let me book a slot for right after the busy season at the same price, with the X-ray up front, so I can see in numbers how much the current site is costing me per month in ad-driven sales.",
+  "price_too_cheap": 600,
+  "price_cheap": 1200,
+  "price_expensive": 2500,
+  "price_too_expensive": 4000
+}

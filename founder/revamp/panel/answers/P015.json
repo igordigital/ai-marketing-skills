@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The moment I read 'AI-first process' I figured I'd get the same cookie-cutter template everybody else gets, and three grand is a lot to put into a store that's my second channel, not my main one. The rollback promise is nice, but nobody guarantees my Google rankings won't drop.",
+  "objection": "They say URLs and apps stay put, but there's no promise about my search rankings, and a cold email from somebody selling AI is exactly who I'd expect to break something and disappear after 30 days.",
+  "would_change_my_mind": "A guarantee that covers my Google traffic, not just mobile speed, plus a couple of real store owners like me I could call who went through it and kept their rankings.",
+  "price_too_cheap": 500,
+  "price_cheap": 1000,
+  "price_expensive": 2000,
+  "price_too_expensive": 3000
+}

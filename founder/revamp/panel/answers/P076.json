@@ -1,0 +1,13 @@
+{
+  "id": "P076",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is close to a month of my ad budget, and this is a side business. I'd put it on Upwork or Fiverr and get a decent theme refresh for a few hundred before paying a stranger who cold-emailed me.",
+  "objection": "Who are you? This landed in my inbox out of nowhere, and $3,000 'from' means it's probably more once they start. The mock-up looks nice, but anyone can make a pretty picture.",
+  "would_change_my_mind": "Seeing real before-and-after numbers from Shopify stores my size, with owners I could actually contact, and a price under about $1,200.",
+  "price_too_cheap": 150,
+  "price_cheap": 500,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

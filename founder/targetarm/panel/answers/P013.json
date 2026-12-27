@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "other",
+  "reason": "Drones and defense tech are exactly where I want a little skin in the game, and real Army and Space Force contracts plus $1M in revenue make it more than a slide deck. I'd put in $250 as a lottery ticket, not real savings.",
+  "objection": "Over $100M valuation on about $1M of revenue is steep, and I keep wondering if a small company can really beat the big defense primes, or if one of them just builds its own arm. Only 26 investors so far doesn't make me feel the crowd is behind it either.",
+  "would_change_my_mind": "If the Army's pricing request doesn't turn into an actual production order within a year, or I hear a prime is building the same thing, I'd stay out.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.5,
+  "price_expensive": 4.5,
+  "price_too_expensive": 6.0
+}

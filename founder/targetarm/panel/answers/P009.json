@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "This is exactly the kind of company I want my money behind: real Army, Air Force and Space Force contracts and soldiers already training with it, not just a pitch deck. I'd put in $250, a small amount I can afford to have locked up, because it's savings I can't touch for years.",
+  "objection": "Common stock in a private company means my money is stuck for years with no way to sell, and $106 million feels like a lot for a company doing about $1 million in revenue, even with the price cut.",
+  "would_change_my_mind": "If the Army's pricing request doesn't turn into an actual production order, I'd hold off rather than invest.",
+  "price_too_cheap": 1.0,
+  "price_cheap": 2.75,
+  "price_expensive": 4.5,
+  "price_too_expensive": 5.5
+}

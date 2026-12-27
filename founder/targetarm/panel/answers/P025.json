@@ -1,0 +1,13 @@
+{
+  "id": "P025",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "A $106 million valuation on about $1 million of revenue is roughly 100 times sales for a company still living on R&D contracts, and calling it 'reduced' from $125M doesn't make it cheap. I'd invest $0 at this price; at a fraction of it I might put in $500.",
+  "objection": "The price is rich for a tiny company, and I keep asking whether a small outfit can beat the big defense primes once the Army decides it actually wants to buy launch-and-recover arms, plus I can't easily sell the shares at my age.",
+  "would_change_my_mind": "A valuation closer to $25-30 million, or a signed Army production order instead of a pricing request.",
+  "price_too_cheap": 0.3,
+  "price_cheap": 0.8,
+  "price_expensive": 1.5,
+  "price_too_expensive": 2.5
+}

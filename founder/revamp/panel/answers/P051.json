@@ -1,0 +1,13 @@
+{
+  "id": "P051",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is a big slice of what my little store brings in, and I built the thing myself in the Shopify editor, so I'd rather spend a few weekends on a new theme than pay someone. On top of that, we're heading into busy season and I'm not touching my storefront right now.",
+  "objection": "$3,000 is a lot of money for something I could mostly do myself for the price of a theme, and I get cold emails like this every week, so I don't know what this 'AI-first process' actually adds.",
+  "would_change_my_mind": "A version under $1,000, or a cheap standalone Store X-ray that shows me in dollars what my current design is costing me, booked for after the busy season.",
+  "price_too_cheap": 200,
+  "price_cheap": 500,
+  "price_expensive": 1200,
+  "price_too_expensive": 2000
+}

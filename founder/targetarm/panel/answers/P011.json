@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "I'd put $0 in. Over 100x trailing revenue for a hardware company that sells mostly to the military, and my money could sit locked up for 7 to 10 years with no way out. The 'reduced' valuation still looks rich to me.",
+  "objection": "$106M on about $1M in revenue, and these are illiquid shares I can't sell. Defense procurement moves slowly, so even if the Army buys, an exit could be a decade away.",
+  "would_change_my_mind": "A real Army production contract or program-of-record order, not just a request for pricing, plus a valuation closer to $30-40M. Then I might put in $500.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.25,
+  "price_expensive": 2.5,
+  "price_too_expensive": 3.5
+}

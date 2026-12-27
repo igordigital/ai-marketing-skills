@@ -1,0 +1,13 @@
+{
+  "id": "P067",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Three grand is a big chunk of what this side store makes me in a year, and I built the thing myself with a theme. I'd rather spend a couple of weekends tweaking it than hand that over, especially for something that sounds like an AI template.",
+  "objection": "I'm paying $3,000 for an 'AI-first process' that'll probably spit out the same polished-but-generic look every other Shopify store has, and I can't prove the redesign will actually earn that money back.",
+  "would_change_my_mind": "A DIY version under $500: just the Store X-ray report and the design direction so I can build it myself, or hard proof from stores my size that a revamp paid for itself in a few months.",
+  "price_too_cheap": 150,
+  "price_cheap": 400,
+  "price_expensive": 900,
+  "price_too_expensive": 1800
+}

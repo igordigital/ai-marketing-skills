@@ -1,0 +1,13 @@
+{
+  "id": "P080",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "The mock-up of my own store looks good, I'll admit that, but $3,000 is a big piece of what this side business clears in a year, and I earn $35k. I'd also be putting that money down on an email from people I've never heard of.",
+  "objection": "If my Google rankings drop or one of my apps breaks after launch, I lose sales I can't afford to lose. Thirty days of fixes doesn't cover me if the damage shows up in month two.",
+  "would_change_my_mind": "A smaller starter version around $1,200, or the chance to talk to two or three store owners my size who kept their rankings after the revamp.",
+  "price_too_cheap": 400,
+  "price_cheap": 900,
+  "price_expensive": 1800,
+  "price_too_expensive": 3000
+}

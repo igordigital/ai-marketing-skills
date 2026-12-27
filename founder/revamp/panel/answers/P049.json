@@ -1,0 +1,13 @@
+{
+  "id": "P049",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've paid for a website before that ran late and was never finished, and a cold email promising seven days sounds just like what they promised me last time. The mock-up is nice, but I'm not handing $1,500 to someone I've never heard of off one email.",
+  "objection": "AI-first sounds like they'll give me the same template every other store has, and 'senior designer' could mean anybody. I don't know who these people are or whether they'll still answer the phone on day 10.",
+  "would_change_my_mind": "Talking to two or three real Shopify owners like me whose stores they did, and seeing those live stores look different from each other, not cookie-cutter.",
+  "price_too_cheap": 800,
+  "price_cheap": 2000,
+  "price_expensive": 4500,
+  "price_too_expensive": 7000
+}

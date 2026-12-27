@@ -1,0 +1,270 @@
+{
+ "business": "The 7-Day Store Revamp: AI-first Shopify store redesign with a senior designer, live in 7 days, from $3,000",
+ "seed": 863723,
+ "dealt": 100,
+ "answered": 100,
+ "skipped": [],
+ "buys": 0,
+ "passes": 100,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Full-time owner of a small established brand, store revenue about $150k-$1M a year",
+   40,
+   0.0
+  ],
+  [
+   "Growing brand with a small team, store revenue about $1M-$5M a year",
+   20,
+   0.0
+  ],
+  [
+   "Side-business store owner, store revenue under about $150k a year",
+   30,
+   0.0
+  ],
+  [
+   "Brick-and-mortar retailer whose Shopify store is a secondary channel",
+   10,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Numbers-driven grower",
+   15,
+   0.0
+  ],
+  [
+   "Price shopper",
+   15,
+   0.0
+  ],
+  [
+   "Burned before",
+   15,
+   0.0
+  ],
+  [
+   "DIY tinkerer",
+   15,
+   0.0
+  ],
+  [
+   "Brand and design conscious",
+   10,
+   0.0
+  ],
+  [
+   "Ignores cold outreach",
+   7,
+   0.0
+  ],
+  [
+   "Too busy to deal with it",
+   15,
+   0.0
+  ],
+  [
+   "AI sceptic",
+   8,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$125,000 and up",
+   34,
+   0.0
+  ],
+  [
+   "under $73,000",
+   32,
+   0.0
+  ],
+  [
+   "$73,000 to $125,000",
+   34,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   43,
+   [
+    "The mock-up is nice but a pretty homepage isn't a business case. A cold email promising a full redesign in seven days gives me no conversion numbers, and I'm not risking a store that already sells on a stranger's word.",
+    "I already paid someone for a site that ran late and never got finished, and now an email promises a full redesign in seven days. The mock-up looks nice, but $3,000 is real money for a side business where most of my sales come from repeat customers and Instagram anyway."
+   ],
+   [
+    "P001",
+    "P004"
+   ]
+  ],
+  [
+   "price",
+   38,
+   [
+    "Three grand for a store redesign when I can buy a premium theme for a few hundred and get a Fiverr or Upwork person to set it up for under a thousand. The mock-up is nice, but I'd still get two more quotes before paying anyone.",
+    "The mock-up of my own store is a neat trick, but $3,000 is a big chunk of what a side store like mine clears in a year. I'd get a couple of quotes and look on Fiverr and Upwork first, where I can find a Shopify theme person for a few hundred bucks."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "timing",
+   11,
+   [
+    "The mock-up of my own store is a nice touch and $3k isn't the problem, but we're heading into busy season and I'm not touching the storefront when orders are peaking. The last time someone promised me a quick redesign it ran late and was never finished, so I'm not starting one now.",
+    "The mock-up of my own store honestly looks good, but we're heading into busy season and I can't take on a site project while I'm packing orders and answering customers. Even 'approve one direction on Day 2' means time I don't have, and I won't risk the store changing in the middle of my best weeks."
+   ],
+   [
+    "P029",
+    "P030"
+   ]
+  ],
+  [
+   "habit",
+   4,
+   [
+    "I built this store myself and the sales are coming in fine. The mock-up is nice, but $3,000 buys a lot of packaging, and I can get a new premium theme for a few hundred and set it up myself over a couple of weekends.",
+    "I built this store myself and I'd rather give up a few weekends than $3,000. The mock-up is nice, but I could pick a newer theme and rebuild it myself for a couple hundred bucks."
+   ],
+   [
+    "P013",
+    "P036"
+   ]
+  ],
+  [
+   "quality",
+   2,
+   [
+    "My brand is the whole business. My repeat customers and my Instagram following come for the look, and I don't hand that to an 'AI-first process' with one design direction and seven days. The mock-up is a clever hook, but at my size $3,000 and a week reads like a template with my logo on it, not a brand I'd be proud of.",
+    "The mock-up is clever, but it looks like a nicer template with my logo on it, and 'AI-first' tells me I'll end up looking like every other Shopify store. For a side business, $3,000 is real money to spend on something that might not look like my brand."
+   ],
+   [
+    "P035",
+    "P073"
+   ]
+  ],
+  [
+   "need",
+   2,
+   [
+    "My sales come from repeat customers and Instagram, not people judging my homepage, so I can't see $3,000 of a side business's money coming back from a nicer-looking store. And 'proprietary AI-first process' tells me it'll end up looking like every other template.",
+    "The mock-up looks nice, but nothing here tells me it will lift my conversion rate, and $3,000 for a prettier store with no payback math is a hard sell when a $350 theme and a couple of weekends gets me most of the way there."
+   ],
+   [
+    "P060",
+    "P079"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Real before-and-after conversion rate and revenue figures from three or four stores my size, ideally ones I can check, plus a guarantee tied to conversion and not just page speed.",
+  "Hard numbers from stores my size showing conversion went up after the revamp, or a price under about $1,500 so it lands in the same range as my other quotes.",
+  "A smaller package around $800-$1,000, or proof from stores my size that a revamp brought in enough extra sales to cover the cost within a few months.",
+  "Talking to two or three real small Shopify owners they've done this for, plus seeing their before-and-after stores and sales numbers, and paying nothing until the site is actually live and I've approved it.",
+  "Hard numbers from stores like mine showing a conversion lift after the revamp, or the X-ray sold on its own for a few hundred bucks so I can fix things myself and see if it works.",
+  "A lighter package around $1,200-$1,500 that covers just the homepage and product pages, plus a portfolio of real stores they've done with a look I actually like.",
+  "Real before-and-after conversion numbers from comparable Shopify stores, or a guarantee tied to conversion rate (say, part of the fee back if CR doesn't improve within 60 days of launch).",
+  "A recommendation from another store owner I know or trust, plus real before-and-after conversion numbers from stores like mine. Then I'd take a call.",
+  "Live stores from three or four past clients at my revenue level, plus a call with one of those owners who'd tell me it really launched on day 7 and didn't hurt conversion.",
+  "A price around $1,200-1,500, or real before-and-after conversion numbers from stores like mine showing the redesign pays for itself out of the ad spend I'm already running.",
+  "A much cheaper DIY-friendly option, like just the Store X-ray report and a design direction for a couple hundred dollars that I could build myself, from someone with real store owners I can check.",
+  "Seeing two or three real stores like mine they've done, with owners I could actually contact, plus their sales numbers before and after the revamp.",
+  "Hard proof from stores my size that a revamp like this raised conversion enough to pay for itself within a few months, or a cheaper option around $1,000 where they do the X-ray and the setup and I do the rest.",
+  "Real before-and-after conversion numbers from stores my size, or a guarantee tied to sales or conversion rate, plus a price closer to $1,500.",
+  "A guarantee that covers my Google traffic, not just mobile speed, plus a couple of real store owners like me I could call who went through it and kept their rankings.",
+  "A fixed all-in price around $1,500-2,000, plus proof from a couple of stores my size that kept their Google traffic after the switch.",
+  "A call where they show me two or three live stores of my size they revamped, with real before-and-after conversion numbers and an owner I can actually talk to, plus proof it takes under an hour of my time all week.",
+  "A guarantee tied to organic traffic and conversion rate (refund or free fixes if they drop over 60-90 days), plus three or four case studies from stores my size with before-and-after Search Console data I can verify.",
+  "Two or three Shopify stores my size that they revamped, with the store owners' contact details so I can ask them myself, plus a clause that refunds me if launch slips past an agreed date.",
+  "Real before-and-after conversion numbers from small Shopify stores like mine, or a guarantee tied to sales instead of just speed, or a smaller starter package around $1,200.",
+  "Before-and-after conversion rate numbers from stores my size, or a guarantee tied to conversion rate instead of just mobile speed.",
+  "Three or four real Shopify stores my size that they redesigned, with before-and-after conversion numbers and an owner I could actually message, plus a guarantee tied to conversion rate and not just speed.",
+  "A price under about $1,500, or proof from stores my size that sales went up enough to cover the cost within a few months.",
+  "Proof from Shopify stores my size: before-and-after Search Console traffic and a couple of owners I could actually talk to, plus a guarantee that covers an SEO drop and not just mobile speed.",
+  "Before-and-after conversion numbers from stores my size, or a guarantee tied to conversion rate (part refund if it doesn't go up within 60 days).",
+  "Real case studies from stores my size showing conversion rate before and after, with a store owner I can actually call, plus a guarantee tied to conversion rather than just speed.",
+  "Real case studies from stores my size showing conversion rate before and after, plus an A/B test or split-traffic launch (the duplicate theme makes that possible) with a guarantee tied to conversion rather than speed.",
+  "Real stores they've redone that I can visit, with before-and-after sales numbers, and a price closer to $1,000 so it lines up with the quotes I'd get elsewhere.",
+  "Booking a slot for right after busy season, plus a guarantee tied to the 7-day deadline (money back or a real discount if it launches late), and a couple of Shopify store owners my size I could actually talk to.",
+  "Let me book a slot for right after the season, with the X-ray showing how many sales the current site is actually losing so I know the $3,000 pays back.",
+  "Pay nothing until it's live and I've signed off, or get my money back if it misses day 7, plus a price closer to $1,000 to $1,500 for a store my size.",
+  "A much smaller starter version under about $1,000, or paying mostly after it's live and working, with reviews from other tiny stores my size.",
+  "A referral from another store owner I know and trust who had it done, with their real before-and-after numbers.",
+  "A much smaller price, around $1,000, or proof from a shop like mine that the redesign actually brought in more online orders.",
+  "A portfolio of real, live stores this senior designer has revamped for brands at my level that actually look distinctive, plus a call with the designer themselves (not a sales rep) before I pay anything, and two or three directions to choose from instead of one.",
+  "Hard numbers from stores my size showing the revamp paid for itself in extra sales within a few months, plus a lower price, around $1,500.",
+  "A referral from an owner I know, plus before-and-after conversion numbers from comparable stores at my revenue level, not just speed scores.",
+  "Before-and-after conversion rate and revenue data from three or four Shopify stores my size that I can verify, or a guarantee tied to conversion rate instead of page speed.",
+  "A firm price around $1,200-$1,500 with no add-ons, or a guarantee tied to conversion rate instead of just speed, so I'm not paying for something that only looks nicer.",
+  "Let me book a slot for right after the busy season at the same price, with the X-ray up front, so I can see in numbers how much the current site is costing me per month in ad-driven sales.",
+  "A firm all-in price around $1,500, or a guarantee tied to conversion rate, plus case studies with real before-and-after sales numbers from stores my size.",
+  "Seeing two or three live stores like mine they've actually redone, with before-and-after sales numbers, and a straight answer on how many hours I personally have to put in that week.",
+  "Proof from other $1M+ stores: before-and-after Search Console traffic and conversion numbers, plus a guarantee that covers an organic traffic drop, not just mobile speed.",
+  "Three or four live Shopify stores at my size they've redesigned, with owners I can actually contact, plus a short call where I see who the senior designer is. A referral from another store owner would do it fastest.",
+  "Before-and-after conversion numbers from real stores my size that I could check, plus a price under about $1,200 or paying only if sales go up.",
+  "Real before-and-after stores from small shops like mine with actual conversion numbers, and a price closer to $1,000-$1,500, without the AI pitch up front.",
+  "Proof from owners like me: two or three established Shopify stores I can actually look up, with their before-and-after Google traffic and sales from 60-90 days after the revamp, plus a written promise to roll back and refund the balance if organic traffic drops in the first month.",
+  "Before-and-after numbers from three or four stores my size (conversion rate, revenue and organic traffic 60-90 days after launch) that I could check, plus a guarantee tied to conversion or rankings rather than just speed.",
+  "Talking to two or three real Shopify owners like me whose stores they did, and seeing those live stores look different from each other, not cookie-cutter.",
+  "Talking to two or three real Shopify owners my size they've done this for, with before-and-after traffic numbers, plus a written promise to fix or roll back for free if my organic traffic drops in the first 60 days.",
+  "A version under $1,000, or a cheap standalone Store X-ray that shows me in dollars what my current design is costing me, booked for after the busy season.",
+  "Seeing real before-and-after conversion numbers from stores my size, plus a slot booked for right after the busy season ends.",
+  "Before-and-after conversion rate data from comparable stores, or a guarantee tied to conversion rate rather than just mobile speed, offered for a slot after my busy season.",
+  "Hard numbers from stores like mine showing more sales after the revamp, or a price closer to $1,500 so it feels like a smaller risk.",
+  "Before-and-after conversion rate data from three or four similar-sized stores, or a guarantee tied to conversion rate rather than just page speed.",
+  "Seeing three or four real stores like mine that they revamped, ones that don't look alike, with before-and-after sales numbers, and a chance to talk to the actual senior designer before paying anything.",
+  "A fixed price around $1,500 with nothing added later, plus proof from other small Shopify stores like mine that their sales went up after the revamp.",
+  "Hard proof from similar stores that the redesign lifted conversion rate enough to pay back the $3,000 within a couple of months, offered for after the busy season.",
+  "Real numbers from stores like mine, small and mostly repeat buyers, showing the revamp paid for itself in sales within a few months. Or a cheaper option, just the Store X-ray report so I could make the fixes myself.",
+  "A guarantee tied to sales or conversion rate, not just speed, or numbers from stores my size that sell through Instagram showing more sales after the revamp.",
+  "A portfolio of real before-and-after stores from brands I'd respect, plus a lower starting price around $1,500-2,000 or proof the redesign actually lifted sales for stores like mine.",
+  "A recommendation from another store owner I know, plus before-and-after sales numbers from real stores like mine. Not just speed scores.",
+  "A portfolio of real stores with a strong brand look that they've revamped, a call with the actual designer, and a slot booked after the busy season ends.",
+  "A guarantee tied to conversion rate (like a partial refund if CVR isn't up after 60 days), or real before-and-after conversion data from stores my size, at closer to $1,500.",
+  "A portfolio of real Shopify stores they've redesigned, with live links, plus before-and-after Google traffic from those stores and a call with the actual designer.",
+  "Two or three before-and-after case studies from stores my size, with real conversion numbers and an owner I could actually contact, plus a clear itemized quote that beats what Upwork would charge me for the same work.",
+  "A DIY version under $500: just the Store X-ray report and the design direction so I can build it myself, or hard proof from stores my size that a revamp paid for itself in a few months.",
+  "A free Store X-ray first that shows real numbers on what my current theme is costing me, plus a written promise to fix any ranking drop or app breakage for 90 days, at a fixed price.",
+  "Three or four live Shopify stores in my size range they've revamped, with owners I can actually contact and before/after conversion numbers, not just speed scores.",
+  "A recommendation from a store owner I actually know or follow, with live before-and-after stores and real sales numbers I can check myself.",
+  "Before-and-after conversion numbers from stores my size, or a guarantee tied to conversion rate, e.g. part of the balance refunded if conversion doesn't go up within 60 days.",
+  "A price closer to $1,000, or paying the whole thing only after it's live and I've seen it's faster, plus a few real before-and-after stores my size that don't look generic.",
+  "A portfolio of past revamps that all look clearly different from each other and on-brand, plus a call with the actual senior designer before I pay anything.",
+  "A cheaper version around $1,000, or a guarantee tied to my conversion rate instead of just mobile speed.",
+  "A conversion-rate guarantee or results from stores my size, or a much smaller price, like $1,000 or under, or paying part of it from the lift in sales",
+  "Seeing real before-and-after numbers from Shopify stores my size, with owners I could actually contact, and a price under about $1,200.",
+  "Two or three live stores at my size they've actually revamped that don't look alike, plus proof the whole thing takes me under two hours of my own time.",
+  "Talking to two or three store owners like me they revamped at least three months ago, with their before-and-after Google traffic and sales numbers, plus a written promise to restore my old theme and cover any ranking drop.",
+  "Before-and-after conversion rate numbers from similar-sized stores, or a guarantee tied to conversion rate going up within 60 days.",
+  "A smaller starter version around $1,200, or the chance to talk to two or three store owners my size who kept their rankings after the revamp.",
+  "Real before-and-after sales numbers from stores my size, plus a slot booked for my slow season, so it doesn't land when I'm busiest.",
+  "Proof it pays back: before-and-after numbers from stores like mine showing my Meta ad traffic converts better after the revamp, plus a portfolio of their designs that actually matches my taste. And a price closer to $1,500.",
+  "Two or three live stores in my revenue range I can click through, with owners I could actually message, showing before-and-after conversion or speed numbers and that it really launched in 7 days.",
+  "A price closer to $1,500 and a slot after the busy season, plus a couple of real before-and-after stores with sales numbers I could check.",
+  "Real numbers from stores my size showing the revamp paid for itself in sales within a couple of months, plus a promise that it takes no more than an hour or two of my time.",
+  "Hard numbers from stores like mine showing a conversion-rate lift after the revamp, ideally with a guarantee tied to conversion, not just mobile speed.",
+  "A portfolio of real live stores they've revamped for design-led brands like mine, plus a short call with the actual senior designer, so I can judge their taste before any deposit.",
+  "A version under $1,000, or proof from stores my size that the redesign paid for itself in sales within a few months.",
+  "A recommendation from another shop owner I actually know who used them and kept their rankings, plus a price closer to $1,000 since online is my side channel.",
+  "A referral from another small store owner I know showing their sales went up after the revamp, at a price nearer $1,000.",
+  "Real Shopify store owners my size I could actually check, before-and-after links to live stores, and paying the whole thing only after it launches and I see it's faster, at a price closer to $1,000.",
+  "A lighter package around $1,000 to $1,200, or proof from stores my size that the revamp made back its cost in extra sales within a few months.",
+  "Real numbers from stores my size showing the revamp paid for itself in a couple of months, or a price closer to $1,500.",
+  "A portfolio of real stores they've done, with the owners named so I could call one, that don't look alike, plus a clear before-and-after sales number from a shop my size.",
+  "A price closer to $1,200-1,500, or a guarantee tied to conversion rate or sales, not just mobile speed, plus proof from a few similar small stores that kept their Google traffic.",
+  "Before-and-after conversion numbers from a few stores like mine that I can actually contact, plus a guarantee tied to launch date or results, not just page speed.",
+  "Hard numbers from comparable stores showing the revamp paid for itself in conversion lift within a couple of months, plus a lower entry price around $1,500.",
+  "Before-and-after conversion numbers from stores my size, plus a guarantee tied to conversion rate rather than speed, and a call with the actual senior designer.",
+  "Before-and-after conversion rate figures from stores like mine, ideally with a guarantee tied to conversion rate rather than just speed.",
+  "Seeing two or three live stores of my size they revamped, with their before-and-after traffic and rankings six months later, and being able to talk to those owners."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 100
+}
